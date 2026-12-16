@@ -1,0 +1,32 @@
+import random
+
+# 1. Nhap thong tin benh nhan
+ten = input("Nhap ten benh nhan: ")
+gioi_tinh = input("Nhap gioi tinh: ")
+nam_sinh = input("Nhap nam sinh: ")
+dien_thoai = input("Nhap so dien thoai: ")
+email = input("Nhap email: ")
+trieu_chung = input("Nhap trieu chung ban dau: ")
+chi_phi = input("Nhap chi phi kham: ")
+
+#2. Chuyen doi kieu du lieu
+nam_sinh = int(nam_sinh)
+chi_phi = float(chi_phi)
+
+# 3. Tao ma benh nhan tu dong
+so_ngau_nhien = random.randint(100, 999)
+ma_benh_nhan = f"BN{nam_sinh}{so_ngau_nhien}"
+
+
+# 4. Hien thi the benh nhan
+print("\n--- THE BENH NHAN ---")
+
+print(f"Ma BN       : {ma_benh_nhan}")
+
+print(f"\nTen         : {ten} ({type(ten).__name__})")
+print(f"Gioi tinh   : {gioi_tinh} ({type(gioi_tinh).__name__})")
+print(f"Nam sinh    : {nam_sinh} ({type(nam_sinh).__name__})")
+print(f"Dien thoai  : {dien_thoai} ({type(dien_thoai).__name__})")
+print(f"Email       : {email} ({type(email).__name__})")
+print(f"Trieu chung : {trieu_chung} ({type(trieu_chung).__name__})")
+print(f"Chi phi     : {chi_phi} VND ({type(chi_phi).__name__})")
